@@ -1,0 +1,463 @@
+﻿esquema,grupo,numero_pieza,nombre_es,nombre_original_cn,nombre_en_documento
+1,La impresora completa,20.202.0038,Impresora OrangeStorm Giga (máquina base),裸机,Bare Machine
+2,La impresora completa,20.203.0073,Kit del portabobinas,料架套件,Spool Holder Kit
+2,La impresora completa,20.203.0074,Conjunto del soporte del sensor de fin de filamento,断料检测支架组件,Filament Runout Detection Holder Assembly
+2,La impresora completa,20.203.0069,Conjunto de los ejes X e Y,XY轴组件,X & Y Axis Assembly
+2,La impresora completa,20.203.0072,Conjunto de la guía de filamento,导料组件,Filament Guide Assembly
+2,La impresora completa,20.203.0075,Conjunto de la pantalla,显示屏组件,Screen Assembly
+2,La impresora completa,02.203.0101,Perfil superior trasero,顶后型材,Rear Profile
+2,La impresora completa,20.203.0068,Conjunto de la columna izquierda del eje Z,Z左组件,Left Assembly of the Z-Axis
+2,La impresora completa,20.203.0071,Conjunto del portabobinas de 5 kg,5KG料架组件,5KG Filament Holder Assembly
+2,La impresora completa,20.203.0070,Conjunto de la columna derecha del eje Z,Z右组件,Right Assembly of the Z-Axis
+2,La impresora completa,02.203.0100,Perfil superior delantero,顶前型材,Front Profile
+2,La impresora completa,20.203.0076,Conjunto de escuadra de perfil (se monta después del bastidor),型材角码组件（后装）,Corner Connector of the Profile
+2,La impresora completa,20.203.0067,Conjunto de la base,底部组件,Base Assembly
+3,Base,20.203.0067,Conjunto de la base,底部组件,Base Assembly
+4,Base,03.202.0063,Panel delantero,前面板,Front Panel
+4,Base,20.204.0161,Conjunto de la caja de la fuente,电源箱组件,Power Box Assembly
+4,Base,20.204.0162,Conjunto de cama caliente n.º 0,,0#Heated Bed Main Assembly Cat # 001460
+4,Base,03.202.0065,Panel izquierdo,左面板,Left Panel
+4,Base,03.202.0071,Canaleta de cables,线槽,Groove
+4,Base,20.204.0165,Conjunto de cama caliente n.º 3,,3#Heated Bed Main Assembly Cat # 001463
+4,Base,03.202.0064,Panel trasero,后面板,Back Panel
+4,Base,20.204.0164,Conjunto de cama caliente n.º 2,,2#Heated Bed Main Assembly Cat # 001462
+4,Base,05.201.0152,Tope de la placa PEI,PEI限位块,PEI Limit Block
+4,Base,03.202.0062,Panel derecho,右面板,Right Panel
+4,Base,20.204.0163,Conjunto de cama caliente n.º 1,,OrangeStorm Giga 1 1#Heated Bed Main Assembly Cat # 001461
+4,Base,20.204.0160,Conjunto de la caja de la placa base,主板箱组件,Motherboard Box Assembly
+5,Módulo de cama caliente,20.206.0033,Conjunto de base magnética con placa PEI,PEI软磁组件,PEI Soft Magnet Assembly
+5,Módulo de cama caliente,09.201.0031,"Tornillo Allen avellanado, rosca parcial, M4×50",内六角沉头半螺纹螺钉 M4*50,"M4 x 50 Hex Socket Countersunk Head Screws, Half Threaded"
+5,Módulo de cama caliente,06.204.0014,Muelle de compresión para matrices,模具弹簧,Mould Coil Spring
+5,Módulo de cama caliente,04.209.0011,Placa de la cama caliente,热床板,Heated Bed Board
+5,Módulo de cama caliente,13.202.0015,Lámina magnética flexible,软磁铁,Soft Magnet
+5,Módulo de cama caliente,12.202.0050,Aislante térmico,保温棉,Heat Preservation Cotton
+5,Módulo de cama caliente,13.202.0016,Placa PEI,,PEI Plate Cat # 001450
+6,Módulo de cama caliente,09.202.0010,Tornillo Allen de cabeza abombada M3×18,内六角半圆头螺钉 M3*18,M3*18 Hex Socket Half Round Head Screws
+6,Módulo de cama caliente,05.201.0152,Tope de la placa PEI,PEI限位块,PEI Limited Block
+7,Caja de la fuente de alimentación,20.204.0161,Conjunto de la caja de la fuente,电源箱组件,Power Box Assembly
+8,Caja de la fuente de alimentación,09.202.0014,Tornillo Allen de cabeza abombada M4×5,内六角半圆头螺钉 M4*5,M4 x 5 Hex Socket Half Round Head Screws
+8,Caja de la fuente de alimentación,01.201.0018,Módulo de control de calentamiento de la cama,热床模块,Heated Bed Module
+8,Caja de la fuente de alimentación,09.202.0031,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screws
+8,Caja de la fuente de alimentación,04.201.0023,Fuente de alimentación de 400 W,开关电源-400W,Power Switch-400W
+8,Caja de la fuente de alimentación,03.202.0058,Carcasa de la caja de la fuente,电源箱,Power Box
+8,Caja de la fuente de alimentación,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screws
+8,Caja de la fuente de alimentación,04.203.0027,Ventilador axial 5020,,5020 Axial Fans Cat # 001430
+8,Caja de la fuente de alimentación,09.202.0045,Tornillo Allen de cabeza abombada M3×25,内六角半圆头螺钉 M3*25,M3 x 25 Hex Socket Half Round Head Screws
+8,Caja de la fuente de alimentación,09.202.0046,Tornillo Allen de cabeza abombada M3×22,内六角半圆头螺钉 M3*22,M3 x 22 Hex Socket Half Round Head Screws
+8,Caja de la fuente de alimentación,03.202.0059,Tapa de la caja de la fuente,电源箱盖板,Power Box Plate
+9,Caja de la placa base,20.204.0160,Conjunto de la caja de la placa base,主板箱组件,Motherboard Box Assembly
+10,Caja de la placa base,03.202.0061,Carcasa de la caja de la placa base,主板箱,Motherboard Box
+10,Caja de la placa base,09.202.0046,Tornillo Allen de cabeza abombada M3×22,内六角半圆头螺钉 M3*22,M3 x 22 Hex Socket Half Round Head Screws
+10,Caja de la placa base,09.202.0014,Tornillo Allen de cabeza abombada M4×5,内六角半圆头螺钉 M4*5,M4 x 5 Hex Socket Half Round Head Screws
+10,Caja de la placa base,09.202.0031,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screws
+10,Caja de la placa base,03.202.0060,Tapa de la caja de la placa base,主板箱盖板,Motherboard Box Plate
+11,Caja de la placa base,03.204.0004,Base del diferencial,漏电开关安装座,RCD Installation Base
+11,Caja de la placa base,09.202.0014,Tornillo Allen de cabeza abombada M4×5,内六角半圆头螺钉 M4*5,M4 x 5 Hex Socket Half Round Head Screws
+11,Caja de la placa base,04.203.0027,Ventilador axial 5020,,5020Axial Fans Cat # 001430
+11,Caja de la placa base,09.202.0018,Tornillo Allen de cabeza abombada M4×8,内六角半圆头螺钉 M4*8,M4 x 8 Hex Socket Half Round Head Screws
+11,Caja de la placa base,20.205.0098,Conjunto de la placa adaptadora del chasis,机箱转接板组件,Chamber Adapter Board Assembly
+11,Caja de la placa base,04.211.0002,Regleta de distribución (negra),分线盒（黑）,Junction Box (Black)
+11,Caja de la placa base,04.201.0023,Fuente de alimentación de 400 W,开关电源-400W,Power Switch-400W
+11,Caja de la placa base,01.201.0041,Placa del driver TMC5160,TMC5160驱动板,TMC5160 Drive Board
+11,Caja de la placa base,04.211.0001,Regleta de distribución (roja),分线盒（红）,Junction Box (Red)
+11,Caja de la placa base,20.205.0099,Conjunto del ventilador de la placa base,主板散热风扇组件,Motherboard Cooling Fan Assembly
+11,Caja de la placa base,04.203.0026,Ventilador axial 5020,5020轴流风扇,5020 Axial Fans
+11,Caja de la placa base,10.202.0185,Alargador USB de la cámara,摄像头USB延长线,Camera USB Extension Cable
+11,Caja de la placa base,20.205.0086,Conjunto de antena,天线组件,Antenna Assembly
+11,Caja de la placa base,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+11,Caja de la placa base,09.202.0045,Tornillo Allen de cabeza abombada M3×25,内六角半圆头螺钉 M3*25,M3 x 25 Hex Socket Half Round Head Screws
+11,Caja de la placa base,01.201.0052,Placa base,,Motherboard Cat # 001405
+12,Ventilador de la placa base y placa adaptadora del chasis,20.205.0099,Conjunto del ventilador de la placa base,主板散热风扇组件,Motherboard Cooling Fan Assembly
+12,Ventilador de la placa base y placa adaptadora del chasis,20.205.0098,Conjunto de la placa adaptadora del chasis,机箱转接板组件,Chamber Adapter Assembly
+13,Ventilador de la placa base y placa adaptadora del chasis,03.202.0067,Placa de fijación de la placa adaptadora,转接固定板,Adapter Fixing Plate
+13,Ventilador de la placa base y placa adaptadora del chasis,09.202.0014,Tornillo Allen de cabeza abombada M4×5,内六角半圆头螺钉 M4*5,M4 x 5 Hex Socket Half Round Head Screw
+13,Ventilador de la placa base y placa adaptadora del chasis,09.203.0026,"Tornillo escalonado ranurado, M3, escalón φ4×2",一字圆柱头台阶螺钉,M3*φ4*2 M3*φ4*2 Slotted Domed Head Step Screws
+13,Ventilador de la placa base y placa adaptadora del chasis,04.203.0026,Ventilador axial 5020,5020轴流风扇,5020 Axial Fans
+13,Ventilador de la placa base y placa adaptadora del chasis,03.202.0096,Tapa del diferencial,漏电开关盖,RCD Cover
+13,Ventilador de la placa base y placa adaptadora del chasis,09.204.0020,"Arandela plana M4, de silicona",平垫M4-硅胶,Gasket M4- Silicone
+13,Ventilador de la placa base y placa adaptadora del chasis,03.202.0078,Soporte del ventilador de la placa base,主板风扇支架,Motherboard Fan Holder
+13,Ventilador de la placa base y placa adaptadora del chasis,09.202.0045,Tornillo Allen de cabeza abombada M3×25,内六角半圆头螺钉 M3*25,M3 x 25 Hex Socket Half Round Head Screw
+13,Ventilador de la placa base y placa adaptadora del chasis,01.201.0040,Placa adaptadora del chasis,机箱转接板,Chamber Adapter Assembly
+13,Ventilador de la placa base y placa adaptadora del chasis,09.202.0031,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+14,Paneles de la base,09.202.0046,Tornillo Allen de cabeza abombada M3×22,内六角半圆头螺钉 M3*22,M3 x 22 Hex Socket Half Round Head Screw
+14,Paneles de la base,09.202.0012,Tornillo Allen de cabeza abombada M3×8,内六角半圆头螺钉 M3*8,M3*8 Hex Socket Half Round Head Screw
+14,Paneles de la base,03.202.0064,Panel trasero,后面板,Back Panel
+14,Paneles de la base,03.202.0063,Panel delantero,前面板,Front Panel
+15,Paneles de la base,09.202.0046,Tornillo Allen de cabeza abombada M3×22,内六角半圆头螺钉 M3*22,M3 x 22 Hex Socket Half Round Head Screw
+15,Paneles de la base,09.202.0012,Tornillo Allen de cabeza abombada M3×8,内六角半圆头螺钉 M3*8,M3 x 8 Hex Socket Half Round Head Screw
+15,Paneles de la base,03.202.0062,Panel derecho,右面板,Right Panel
+15,Paneles de la base,03.202.0065,Panel izquierdo,左面板,Left Panel
+17,Canaleta de cables y pies regulables,09.202.0044,Tornillo Allen de cabeza abombada M4×22,内六角半圆头螺钉 M4*22,M4 x 22 Hex Socket Half Round Head Screw
+17,Canaleta de cables y pies regulables,03.202.0071,Canaleta de cables,线槽,Groove
+17,Canaleta de cables y pies regulables,09.218.0001,Pie regulable,地脚螺丝,Anchor Nuts
+18,Conectores y botones en los perfiles de la base,09.219.0001,"Prisionero ranurado sin cabeza, 4×8",一字槽无头螺钉 4*8,4 x 8 Slotted Head Screws-Unthreaded Stud
+18,Conectores y botones en los perfiles de la base,20.204.0159,Conjunto de perfiles de la base,底部型材组件,Base Profile Assembly
+19,Conectores y botones en los perfiles de la base,20.204.0170,Conjunto del interruptor de encendido,电源开关组件,Power Switch Assembly
+19,Conectores y botones en los perfiles de la base,20.204.0168,Conjunto del conector Ethernet,网线座组件,Ethernet Cable Holder Assembly
+19,Conectores y botones en los perfiles de la base,20.204.0169,Conjunto del conector de red,AC电源插座组件,AC Current Socket Assembly
+19,Conectores y botones en los perfiles de la base,10.202.0169,Cable adaptador de la pantalla,显示屏转接线,Screen Adapter Cable
+19,Conectores y botones en los perfiles de la base,20.204.0166,Conjunto del puerto USB,U盘座组件,USB Flash Drive Assembly
+19,Conectores y botones en los perfiles de la base,20.204.0167,Conjunto del botón de reinicio,复位开关座组件,Reset Switch Assembly
+19,Conectores y botones en los perfiles de la base,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+20,Puerto USB y botón de reinicio,20.204.0166,Conjunto del puerto USB,U盘座组件,USB Flash Drive Assembly
+20,Puerto USB y botón de reinicio,20.204.0167,Conjunto del botón de reinicio,复位开关座组件,Reset Switch Assembly
+21,Puerto USB y botón de reinicio,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+21,Puerto USB y botón de reinicio,03.202.0083,Carcasa del botón de reinicio,复位开关座,Reset Switch Base
+21,Puerto USB y botón de reinicio,03.202.0066,Carcasa del puerto USB,U盘座,USB Flash Drive Base
+21,Puerto USB y botón de reinicio,04.202.0019,Botón de reinicio,复位开关,Reset Switch
+21,Puerto USB y botón de reinicio,10.202.0179,Alargador USB,USB延长线,USB Extension Cable
+22,Conector Ethernet y conector de red,20.204.0168,Conjunto del conector Ethernet,网线座组件,Ethernet Cable Holder Assembly
+22,Conector Ethernet y conector de red,20.204.0169,Conjunto del conector de red,AC电源插座组件,AC Power Socket Assembly
+23,Conector Ethernet y conector de red,09.201.0011,Tornillo Allen avellanado M3×6,内六角沉头螺钉 M3*6,M3 x 6 Hex Socket Countersunk Head Screw
+23,Conector Ethernet y conector de red,09.202.0012,Tornillo Allen de cabeza abombada M3×8,内六角半圆头螺钉 M3*8,M3 x 8 Hex Socket Half Round Head Screw
+23,Conector Ethernet y conector de red,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+23,Conector Ethernet y conector de red,03.202.0069,Carcasa del conector Ethernet,网线座,Ethernet Cable Base
+23,Conector Ethernet y conector de red,10.202.0178,Alargador del cable de red,网络延长线,Ethernet Extension Cable
+23,Conector Ethernet y conector de red,04.202.0021,Conector de red (entrada de alimentación),AC电源插座,AC Power Socket
+24,Perfiles de la base,20.204.0159,Conjunto de perfiles de la base,底部型材组件,Base Profile Assembly
+25,Perfiles de la base,02.203.0083,Perfil trasero de la base,底后型材,Back Profile Base
+25,Perfiles de la base,02.203.0084,Perfil de unión izquierdo,左连接型材,Left Junction Profile
+25,Perfiles de la base,02.203.0086,Perfil de unión derecho,右连接型材,Right Junction Profile
+25,Perfiles de la base,02.203.0081,Perfil izquierdo de la base,底左型材,Left Profile Base
+25,Perfiles de la base,03.202.0092,Placa de unión inferior,底部连接板,Bottom Junction Board
+25,Perfiles de la base,02.203.0080,Perfil derecho de la base,底右型材,Right Profile Base
+25,Perfiles de la base,02.203.0085,Perfil de unión central,中连接型材,Middle Junction Profile
+25,Perfiles de la base,05.201.0145,Tapa del perfil 3060R,3060R型材端盖,
+25,Perfiles de la base,02.203.0082,Perfil delantero de la base,底前型材,Front Profile Base
+25,Perfiles de la base,09.207.0010,"Tornillo Allen de cabeza cilíndrica, con arandela elástica, M8×30",内六角圆柱头弹垫组合螺钉 M8*30,M8 x 30 Hex Socket Domed Head Screws with Washer
+25,Perfiles de la base,09.207.0011,"Tornillo Allen de cabeza cilíndrica, con arandela elástica, M6×30",内六角圆柱头弹垫组合螺钉 M6*30,M6 x 30 Hex Socket Domed Head Screws with Washer
+26,Perfiles superiores del bastidor,02.203.0100,Perfil superior delantero,顶前型材,Front Profile
+26,Perfiles superiores del bastidor,02.203.0101,Perfil superior trasero,顶后型材,Back Profile
+27,Guía de filamento,20.203.0072,Conjunto de la guía de filamento,导料组件,Filament guide Assembly
+28,Guía de filamento,04.210.0022,Cámara,摄像头,Camera
+28,Guía de filamento,05.201.0178,Guía de filamento,耗材导向块,Filament Guide Block
+28,Guía de filamento,05.201.0177,Soporte del rodillo de la guía de filamento,导料轮固定件,Filament Guide Pulley Fixation
+28,Guía de filamento,06.201.0021,Rodamiento con ranura en U,U型轴承,U-Shaped Bearing
+28,Guía de filamento,09.202.0018,Tornillo Allen de cabeza abombada M4×8,内六角半圆头螺钉 M4*8,M4 x 8 Hex Socket Half Round Head Screw
+28,Guía de filamento,03.202.0108,Placa de fijación de la cámara,摄像头安装板,Camera Installation Board
+29,Pantalla,20.203.0075,Conjunto de la pantalla,,Screen Assembly Cat # 001451
+30,Pantalla,07.201.0009,"Pantalla táctil capacitiva de 10,1″",10.1寸电容屏,10.1-Inch Capacitive Touch Screen
+30,Pantalla,05.201.0154,Tapa superior de la pantalla,屏幕上盖,Upper Scren Cover
+30,Pantalla,09.202.0013,Tornillo Allen de cabeza abombada M3×14,内六角半圆头螺钉 M3*14,M3 x 14 Hex Socket Half Round Head Screw
+30,Pantalla,05.201.0155,Tapa inferior de la pantalla,屏幕下盖,Lower Screen Cover
+30,Pantalla,09.202.0012,Tornillo Allen de cabeza abombada M3×8,内六角半圆头螺钉 M3*8,M3 x 8 Hex Socket Half Round Head Screw
+30,Pantalla,05.201.0156,Cierre de la pantalla,屏幕卡扣,Screen Snap
+30,Pantalla,10.202.0170,Cable de la pantalla,显示屏线,Screen Cable
+31,Portabobinas de 5 kg,20.203.0071,Conjunto del portabobinas de 5 kg,5KG料架组件,5KG Spool Holder Assembly
+32,Portabobinas de 5 kg,20.204.0189,Conjunto de rodamientos del portabobinas,料架轴承组件,Spool Holder Assembly
+32,Portabobinas de 5 kg,05.201.0223,Casquillo del eje,光轴套管,
+32,Portabobinas de 5 kg,03.202.0082,Base del portabobinas de 5 kg,5KG料架座,5KG Spool Base
+32,Portabobinas de 5 kg,06.202.0011,Eje liso,光轴,Plain Shaft
+32,Portabobinas de 5 kg,06.201.0024,Rodamiento 61900ZZ,61900ZZ轴承,61900ZZ Bearing
+32,Portabobinas de 5 kg,13.204.0007,Pata,脚垫,Foot Pad
+32,Portabobinas de 5 kg,09.204.0022,"Arandela plana M10, pequeña",平垫M10（小）,Gasket M10 (small)
+32,Portabobinas de 5 kg,06.201.0019,Rodamiento con pestaña F6800ZZ,F6800ZZ轴承,F6800ZZ Bearing
+32,Portabobinas de 5 kg,09.202.0018,Tornillo Allen de cabeza abombada M4×8,内六角半圆头螺钉 M4*8,M4 x 8 Hex Socket Half Round Head Screw
+32,Portabobinas de 5 kg,09.204.0019,Arandela plana M4,平垫 M4,M4 Gasket
+33,Portabobinas y soporte del sensor de filamento,20.203.0074,Conjunto del soporte del sensor de fin de filamento,断料检测支架组件,Filament Runout Detection Assembly
+33,Portabobinas y soporte del sensor de filamento,20.203.0073,Kit del portabobinas,料架套件,Spool Holder Kit
+34,Portabobinas y soporte del sensor de filamento,09.202.0009,Tornillo Allen de cabeza abombada M3×12,内六角半圆头螺钉 M3*12,M3 x 12 Hex Socket Half Round Head Screw
+34,Portabobinas y soporte del sensor de filamento,05.201.0163,Soporte del sensor de filamento,断料检测支架,Filament Runout Detection Holder
+34,Portabobinas y soporte del sensor de filamento,05.201.0159,Tubo del portabobinas,料架管,Spool Tube
+34,Portabobinas y soporte del sensor de filamento,05.201.0160,Portabobinas,料架,Spool Holder
+34,Portabobinas y soporte del sensor de filamento,20.204.0190,Conjunto del sensor de fin de filamento,断料检测组件,Filament Runout Detection Assembly
+34,Portabobinas y soporte del sensor de filamento,09.202.0027,Tornillo Allen de cabeza abombada M4×25,内六角半圆头螺钉 M4*25,M4 x 25 Hex Socket Half Round Head Screw
+34,Portabobinas y soporte del sensor de filamento,09.203.0016,Tornillo Allen escalonado de cabeza cilíndrica 4×3×M3,内六角圆柱头台阶螺钉4*3*M3,4*3*M3 Hex Socket Domed Head Step Screw
+35,Sensor de fin de filamento,20.204.0190,Conjunto del sensor de fin de filamento,断料检测组件,Filament Runout Detection Assembly
+36,Sensor de fin de filamento,01.201.0017,Placa del sensor óptico (PCBA),光电开关PCBA,Photoelectrical Switch PCBA
+36,Sensor de fin de filamento,05.201.0068,Soporte del rodillo de presión,压料轮架,Swaging Rolling Holder
+36,Sensor de fin de filamento,03.202.0093,Placa de fijación del sensor de filamento,断料检测固定板,Filament Runout Detection Fixation Board
+36,Sensor de fin de filamento,06.208.0001,Pasador φ3×10,销钉轴φ3-10,φ3-10 Pin Shaft
+36,Sensor de fin de filamento,06.204.0008,Muelle de compresión D6×15,压缩弹簧D6x15,D6x15 Compression Spring
+36,Sensor de fin de filamento,05.201.0162,Tapa inferior del sensor de filamento,断料检测底盖,Filament Runout Detection Bottom Cover
+36,Sensor de fin de filamento,06.201.0007,Rodamiento en V 624,624V型轴承,624 V-Shaped Bearing
+36,Sensor de fin de filamento,06.201.0011,Rodamiento MR93ZZ,MR93ZZ轴承,MR93ZZBearing
+36,Sensor de fin de filamento,05.201.0161,Carcasa del sensor de filamento,断料检测外壳,Filament Runout Detection Housing
+36,Sensor de fin de filamento,09.206.0003,"Tornillo autorroscante Phillips de cabeza alomada, punta aguda, PA 3×8",十字盘头尖尾自攻螺钉/PA 3*8,M3 x 8 Cross Recessed Pan Head Tapping Screws with Sharp Tail
+37,Columna izquierda del eje Z,20.203.0068,Conjunto de la columna izquierda del eje Z,Z左组件,Left Z-Axis Assembly
+38,Columna izquierda del eje Z,02.203.0087,Perfil delantero izquierdo del eje Z,Z轴左前型材,Z-Axis Left Front Profile
+38,Columna izquierda del eje Z,02.203.0088,Perfil trasero izquierdo del eje Z,Z轴左后型材,Z-Axis Left Rear Profile
+38,Columna izquierda del eje Z,20.204.0171,Conjunto móvil trasero izquierdo del eje Z,Z左后运动组件,Z-Axis Left Rear Moving Assembly
+38,Columna izquierda del eje Z,20.204.0172,Conjunto móvil delantero izquierdo del eje Z,Z左前运动组件,Z-Axis Left Front Moving Assembly
+39,Columna izquierda del eje Z,09.202.0053,Tornillo Allen de cabeza abombada M6×28,内六角半圆头螺钉 M6*28,M6 x 28 Hex Socket Half Round Head Screw
+39,Columna izquierda del eje Z,09.207.0011,"Tornillo Allen de cabeza cilíndrica, con arandela elástica, M6×30",内六角圆柱头弹垫组合螺钉 M6*30,M6 x 30 Hex Socket Domed Head Screws with Washer
+39,Columna izquierda del eje Z,09.204.0016,Arandela elástica M6,弹垫 M6,Gasket M6
+39,Columna izquierda del eje Z,09.204.0015,Arandela elástica M8,弹垫 M8,Gasket M8
+39,Columna izquierda del eje Z,09.202.0050,Tornillo Allen de cabeza abombada M8×20,内六角半圆头螺钉 M8*20,M8 x 20 Hex Socket Domed Head Screws with Washer
+39,Columna izquierda del eje Z,02.203.0090,Perfil superior izquierdo del eje Z,Z左顶型材,Z-Axis Left Top Profile
+39,Columna izquierda del eje Z,03.202.0091,Placa de unión superior,顶部连接板,Top Junction Board
+39,Columna izquierda del eje Z,20.204.0176,Conjunto de escuadra de perfil (se monta antes del bastidor),型材角码组件（先装）,Profile Corner Connector Assembly
+40,Columna izquierda del eje Z,20.204.0175,Conjunto del final de carrera óptico,光电限位开关组件,Photoelectrical Limit Switch Assembly
+40,Columna izquierda del eje Z,20.204.0176,Conjunto de escuadra de perfil (se monta antes del bastidor),型材角码组件（先装）,Profile Corner Connector Assembly
+40,Columna izquierda del eje Z,03.202.0068,Placa de fijación del eje Z,Z轴固定板,Z-Axis Fixing Board
+40,Columna izquierda del eje Z,20.204.0174,Conjunto del motor izquierdo del eje Z,Z轴电机左组件,Left Z-Axis Motor Assembly
+40,Columna izquierda del eje Z,20.204.0173,Conjunto del tensor de correa del eje Z,Z轴张紧组件,Z-Axis Belt Tensioner Assembly
+40,Columna izquierda del eje Z,05.202.0010,Correa dentada cerrada de 1140 mm,环形同步带11401140,Loop Timing Belt
+40,Columna izquierda del eje Z,02.203.0089,Perfil inferior izquierdo del eje Z,Z左底型材,Z-Axis Bottom Profile
+40,Columna izquierda del eje Z,09.204.0016,Arandela elástica M6,弹垫 M6,Gasket M6
+40,Columna izquierda del eje Z,09.207.0011,"Tornillo Allen de cabeza cilíndrica, con arandela elástica, M6×30",内六角圆柱头弹垫组合螺钉 M6*30,M6 x 30 Hex Socket Domed Head Screws with Washer
+40,Columna izquierda del eje Z,09.202.0053,Tornillo Allen de cabeza abombada M6×28,内六角半圆头螺钉 M6*28,M6 x 28 Hex Socket Half Round Head Screw
+41,Escuadra de perfil y tensor de correa del eje Z,20.204.0176,Conjunto de escuadra de perfil (se monta antes del bastidor),型材角码组件（先装）,Profile Corner Connector Assembly (Pre- Assembly)
+41,Escuadra de perfil y tensor de correa del eje Z,20.204.0173,Conjunto del tensor de correa del eje Z,Z轴张紧组件,Z-Axis Belt Tensioner Assembly
+42,Escuadra de perfil y tensor de correa del eje Z,09.207.0011,"Tornillo Allen de cabeza cilíndrica, con arandela elástica, M6×30",内六角圆柱头弹垫组合螺钉 M6*30,M6 x 30 Hex Socket Domed Head Screws with Washer
+42,Escuadra de perfil y tensor de correa del eje Z,09.202.0053,Tornillo Allen de cabeza abombada M6×28,内六角半圆头螺钉 M6*28,M6 x 28 Hex Socket Half Round Head Screw
+42,Escuadra de perfil y tensor de correa del eje Z,09.207.0013,"Tornillo Allen de cabeza cilíndrica, con arandela elástica, M6×40",内六角圆柱头弹垫组合螺钉M6*40,M6 x 40 Hex Socket Domed Head Screws with Washer
+42,Escuadra de perfil y tensor de correa del eje Z,02.201.0010,Arandela de la polea,被动轮垫片,Passive Washer
+42,Escuadra de perfil y tensor de correa del eje Z,02.201.0018,Escuadra de perfil,型材角码,Profile Corner Connector Assembly
+42,Escuadra de perfil y tensor de correa del eje Z,03.202.0081,Bloque tensor del eje Z,Z轴张紧块,Z-Axis Tensioner Block
+42,Escuadra de perfil y tensor de correa del eje Z,06.201.0018,Rodamiento con pestaña F635ZZ,F635ZZ轴承,F635ZZBearing
+42,Escuadra de perfil y tensor de correa del eje Z,09.202.0048,Tornillo Allen de cabeza abombada M5×20,内六角半圆头螺钉 M5*20,M5 x 20 Hex Socket Half Round Head Screw
+43,Final de carrera óptico y motor del eje Z,20.204.0175,Conjunto del final de carrera óptico,光电限位开关组件,Photoelectrical Limit Switch Assembly
+43,Final de carrera óptico y motor del eje Z,20.204.0174,Conjunto del motor izquierdo del eje Z,Z轴电机左组件,Left Assembly of the Z-Axis Motor
+44,Final de carrera óptico y motor del eje Z,09.202.0012,Tornillo Allen de cabeza abombada M3×8,内六角半圆头螺钉 M3*8,M3 x 8 Hex Socket Half Round Head Screw
+44,Final de carrera óptico y motor del eje Z,01.201.0044,"Placa del final de carrera óptico, normalmente cerrada",光电限位开关PCBA-常闭,Photoelectrical Limit Switch PCBA- Normal Close
+44,Final de carrera óptico y motor del eje Z,09.203.0018,Tornillo Allen de cabeza cilíndrica M3×30,内六角圆柱头螺钉 M3*30,M3 x 30 Hex Socket Domed Head Screw
+44,Final de carrera óptico y motor del eje Z,05.201.0168,Carcasa inferior del final de carrera óptico,光电限位开关下壳,Photoelectrical Limit Switch-Lower Housing
+44,Final de carrera óptico y motor del eje Z,02.201.0008,Bloque de fijación del motor del eje Z,Z电机固定块,Z-Axis Motor Fixing Block
+44,Final de carrera óptico y motor del eje Z,05.201.0167,Carcasa superior del final de carrera óptico,光电限位开关上壳,Photoelectrical Limit Switch-Upper Housing
+44,Final de carrera óptico y motor del eje Z,09.202.0053,Tornillo Allen de cabeza abombada M6×28,内六角半圆头螺钉 M6*28,M6 x 28 Hex Socket Half Round Head Screw
+44,Final de carrera óptico y motor del eje Z,02.201.0009,Soporte vertical del motor del eje Z,Z电机支撑柱,Z-Axis Motor Holder
+44,Final de carrera óptico y motor del eje Z,08.201.0016,Motor del eje Z,Z轴电机,Z-Axis Motor
+44,Final de carrera óptico y motor del eje Z,09.204.0016,Arandela elástica M6,弹垫 M6,Gasket M6
+44,Final de carrera óptico y motor del eje Z,06.206.0012,"Polea dentada 2GT, 20 dientes, correa de 10 mm, eje de 5 mm",2GT-20齿-带宽10-d5-同步轮,2GT-20Gear-Belt Width 10-d5- Timing Pulley
+45,Conjunto móvil delantero izquierdo del eje Z,20.204.0172,Conjunto móvil delantero izquierdo del eje Z,Z左前运动组件,Z-Axis Left Front Moving Assembly
+46,Conjunto móvil delantero izquierdo del eje Z,06.203.0012,Conjunto del husillo,丝杆组件,Lead Screw Assembly
+46,Conjunto móvil delantero izquierdo del eje Z,06.202.0009,Eje liso,光轴,Plain Shaft
+47,Conjunto móvil delantero izquierdo del eje Z,06.201.0017,Rodamiento 6001ZZ,6001ZZ轴承,6001ZZBearing
+47,Conjunto móvil delantero izquierdo del eje Z,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+47,Conjunto móvil delantero izquierdo del eje Z,05.209.0032,Tubo de silicona,硅胶管,Silicone Tube
+47,Conjunto móvil delantero izquierdo del eje Z,02.201.0005,Alojamiento del rodamiento B,轴承座B,Bearing Base B
+47,Conjunto móvil delantero izquierdo del eje Z,09.202.0047,Tornillo Allen de cabeza abombada M6×16,内六角半圆头螺钉 M6*16,M6 x 16 Hex Socket Half Round Head Screw
+47,Conjunto móvil delantero izquierdo del eje Z,09.204.0016,Arandela elástica M6,弹垫 M6,Gasket M6
+48,Conjunto móvil delantero izquierdo del eje Z,05.209.0036,Junta de goma,橡胶垫,Rubber Pad
+48,Conjunto móvil delantero izquierdo del eje Z,09.203.0032,Tornillo Allen de cabeza cilíndrica M5×20,内六角圆柱头螺钉 M5*20,M5 x 20 Hex Socket Half Round Head Screw
+48,Conjunto móvil delantero izquierdo del eje Z,09.205.0001,Tuerca autoblocante M5,自锁螺母 M5,M5 Self-Hold Nut
+48,Conjunto móvil delantero izquierdo del eje Z,03.202.0090,Placa de unión del eje Z,Z连接板,Z-Axis Connection Board
+48,Conjunto móvil delantero izquierdo del eje Z,09.207.0012,"Tornillo Allen de cabeza cilíndrica, con arandela elástica, M5×10",内六角圆柱头弹垫组合螺钉M5*10,M5 x 10 Hex Socket Domed Head Screws with Washer
+48,Conjunto móvil delantero izquierdo del eje Z,06.201.0020,Rodamiento lineal,直线轴承,Linear Bearing
+49,Conjunto móvil delantero izquierdo del eje Z,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+49,Conjunto móvil delantero izquierdo del eje Z,02.201.0007,Arandela del husillo,丝杆垫片,Lead Screw Gasket
+49,Conjunto móvil delantero izquierdo del eje Z,06.201.0017,Rodamiento 6001ZZ,6001ZZ轴承,6001ZZ Bearing
+49,Conjunto móvil delantero izquierdo del eje Z,02.201.0006,Alojamiento del rodamiento A,轴承座A,Bearing Base A
+49,Conjunto móvil delantero izquierdo del eje Z,09.202.0018,Tornillo Allen de cabeza abombada M4×8,内六角半圆头螺钉 M4*8,M4 x 8 Hex Socket Half Round Head Screw
+49,Conjunto móvil delantero izquierdo del eje Z,06.206.0006,Polea dentada,同步轮,Timing Pulley
+49,Conjunto móvil delantero izquierdo del eje Z,09.204.0010,Arandela plana ancha M5,加大平垫 M5,Gakset Plus M5
+49,Conjunto móvil delantero izquierdo del eje Z,09.202.0047,Tornillo Allen de cabeza abombada M6×16,内六角半圆头螺钉 M6*16,M6 x 16 Hex Socket Half Round Head Screw
+49,Conjunto móvil delantero izquierdo del eje Z,09.204.0016,Arandela elástica M6,弹垫 M6,Gasket M6
+50,Conjunto móvil trasero izquierdo del eje Z,20.204.0171,Conjunto móvil trasero izquierdo del eje Z,Z左后运动组件,Z-Axis Left Rear Moving Assembly
+51,Conjunto móvil trasero izquierdo del eje Z,20.204.0171,Conjunto móvil trasero izquierdo del eje Z,Z左后运动组件,Z-Axis Left Rear Moving Assembly
+51,Conjunto móvil trasero izquierdo del eje Z,06.206.0007,Polea dentada,同步轮,Timing Pulley
+51,Conjunto móvil trasero izquierdo del eje Z,05.202.0011,Correa dentada cerrada de 178 mm,,Loop Timing Belt178 Cat # 001437
+51,Conjunto móvil trasero izquierdo del eje Z,20.204.0172,Conjunto móvil delantero izquierdo del eje Z,Z左前运动组件,Z-Axis Left Front Moving Assembly
+52,Columna derecha del eje Z,20.203.0070,Conjunto de la columna derecha del eje Z,Z右组件,Left Z-Axis Assembly
+53,Columna derecha del eje Z,20.204.0187,Conjunto móvil trasero derecho del eje Z,Z右后运动组件,Z-Axis Right Rear Moving Assembly
+53,Columna derecha del eje Z,02.203.0094,Perfil superior derecho del eje Z,Z右顶型材,Z-Axis Right Top Profile
+53,Columna derecha del eje Z,02.203.0091,Perfil trasero derecho del eje Z,Z轴右后型材,Z-Axis Right Back Profile
+53,Columna derecha del eje Z,03.202.0073,Cierre de la cadena portacables del eje Z,Z拖链卡扣,Z-Shaped Cable Chain Clip
+53,Columna derecha del eje Z,02.203.0092,Perfil delantero derecho del eje Z,Z轴右前型材,Z-Axis Right Front Profile
+53,Columna derecha del eje Z,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+53,Columna derecha del eje Z,02.203.0093,Perfil inferior derecho del eje Z,Z右底型材,Z-Axis Right Bottom Profile
+53,Columna derecha del eje Z,20.204.0186,Conjunto móvil delantero derecho del eje Z,OrangeStorm Giga Z右前运动组件,Z-Axis Right Front Moving Assembly
+54,Columna derecha del eje Z,20.204.0174,Conjunto del motor izquierdo del eje Z,Z轴电机左组件,Left Assembly of the Z-Axis Motor
+54,Columna derecha del eje Z,20.204.0188,Conjunto del motor derecho del eje Z,Z轴电机右组件,Right Assembly of the Z-Axis Motor
+55,Ejes X e Y,20.203.0069,Conjunto de los ejes X e Y,XY轴组件,X & Y Axis Assembly
+56,Ejes X e Y,20.204.0179,Conjunto del eje X,X轴组件,X-Axis Assembly
+56,Ejes X e Y,02.203.0096,Perfil trasero del eje Y,Y后型材,Y-Axis Back Profile
+56,Ejes X e Y,20.204.0184,Conjunto del perfil derecho del eje Y,Y右型材组件,Y-Axis Right Profile
+56,Ejes X e Y,06.202.0010,Eje liso,光轴,Plain Shaft
+56,Ejes X e Y,20.204.0185,Conjunto de la correa del eje Y,,Y-Axis Timing Belt Assembly Cat # 001464
+56,Ejes X e Y,20.204.0183,Conjunto del perfil izquierdo del eje Y,Y左型材组件,Y-Axis Left Profile Assembly
+56,Ejes X e Y,02.203.0095,Perfil delantero del eje Y,Y前型材,Y-Axis Front Profile
+57,Ejes X e Y,20.204.0180,Conjunto del tensor del eje Y,Y轴张紧组件,Y-Axis Tension Assembly
+57,Ejes X e Y,03.202.0076,Bandera del final de carrera del eje Z,Z轴限位片,Z-Axis Limit Plate
+57,Ejes X e Y,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+57,Ejes X e Y,20.204.0181,Conjunto del bloque de ajuste izquierdo del eje Y,Y左调节块组件,Y-Axis Left Adjustment Block Assembly
+57,Ejes X e Y,09.207.0023,"Tornillo Allen de cabeza cilíndrica, con arandela elástica y plana, M6×25",内六角圆柱头弹平垫组合螺钉 M6*25,M6 x 25 Hex Socket Domed Head Screws with Washer
+57,Ejes X e Y,03.201.0057,Placa de unión delantera del eje Y,Y前连接板,Y-Axis Front Connection Board
+57,Ejes X e Y,09.202.0053,Tornillo Allen de cabeza abombada M6×28,内六角半圆头螺钉 M6*28,M6 x 28 Hex Socket Half Round Head Screw
+57,Ejes X e Y,05.201.0147,Tapa del perfil 3030,3030型材端盖,3030Profile Cover
+58,Ejes X e Y,20.204.0182,Conjunto del bloque de ajuste derecho del eje Y,Y右调节块组件,Y-Axis Right Block Adjustment Assembly
+59,"Soporte, final de carrera y motor del eje Y",09.203.0023,Tornillo Allen de cabeza cilíndrica M4×25,内六角圆柱头螺钉 M4*25,M4 x 25 Hex Socket Domed Head Screw
+59,"Soporte, final de carrera y motor del eje Y",06.206.0008,Polea dentada,同步轮,Timing Pulley
+59,"Soporte, final de carrera y motor del eje Y",20.204.0177,Conjunto del soporte del eje Y,Y轴支架组件,Y-Axis Holder Assembly
+59,"Soporte, final de carrera y motor del eje Y",20.204.0178,Conjunto del motor del eje Y,Y轴电机组件,Y-Axis Motor Assembly
+59,"Soporte, final de carrera y motor del eje Y",06.209.0013,Anillo de retención E d8,E型卡簧-d8,E-Shaped Circlip-d8
+59,"Soporte, final de carrera y motor del eje Y",06.206.0010,Polea dentada,同步轮,Timing Pulley
+59,"Soporte, final de carrera y motor del eje Y",03.201.0058,Placa de unión trasera del eje Y,Y后连接板,Y-Axis Rear Connection Board
+59,"Soporte, final de carrera y motor del eje Y",05.202.0011,Correa dentada cerrada de 178 mm,,Loop Timing Belt 178 Cat # 001437
+59,"Soporte, final de carrera y motor del eje Y",09.202.0053,Tornillo Allen de cabeza abombada M6×28,内六角半圆头螺钉 M6*28,M6 x 28 Hex Socket Half Round Head Screw
+59,"Soporte, final de carrera y motor del eje Y",09.207.0023,"Tornillo Allen de cabeza cilíndrica, con arandela elástica y plana, M6×25",内六角圆柱头弹平垫组合螺钉 M6*25,M6 x 25 Hex Socket Domed Head Screws with Washer
+60,"Soporte, final de carrera y motor del eje Y",09.203.0023,Tornillo Allen de cabeza cilíndrica M4×25,内六角圆柱头螺钉 M4*25,M4 x 25 Hex Socket Domed Head Screw
+60,"Soporte, final de carrera y motor del eje Y",20.204.0177,Conjunto del soporte del eje Y,Y轴支架组件,Y-Axis Holder Assembly
+60,"Soporte, final de carrera y motor del eje Y",20.205.0109,Conjunto del final de carrera,限位开关组件,Limit Switch Assembly
+60,"Soporte, final de carrera y motor del eje Y",09.202.0027,Tornillo Allen de cabeza abombada M4×25,内六角半圆头螺钉 M4*25,M4 x 25 Hex Socket Half Round Head Screw
+60,"Soporte, final de carrera y motor del eje Y",03.201.0061,Placa de fijación de la cadena portacables del eje Z,Z拖链安装板,Installation Board of the Z-Axis Cable Chain
+60,"Soporte, final de carrera y motor del eje Y",09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+60,"Soporte, final de carrera y motor del eje Y",06.206.0010,Polea dentada,同步轮,Timing Pulley
+60,"Soporte, final de carrera y motor del eje Y",06.209.0013,Anillo de retención E d8,E型卡簧-d8,E-Shaped Circlip-d8
+60,"Soporte, final de carrera y motor del eje Y",09.202.0053,Tornillo Allen de cabeza abombada M6×28,内六角半圆头螺钉M6*28,M6 x 28 Hex Socket Half Round Head Screw
+60,"Soporte, final de carrera y motor del eje Y",03.201.0058,Placa de unión trasera del eje Y,Y后连接板,Y-Axis Rear Connection Board
+60,"Soporte, final de carrera y motor del eje Y",09.207.0023,"Tornillo Allen de cabeza cilíndrica, con arandela elástica y plana, M6×25",内六角圆柱头弹平垫组合螺钉 M6*25,M6 x 25 Hex Socket Domed Head Screws with Washer
+60,"Soporte, final de carrera y motor del eje Y",05.201.0150,Bloque de fijación del final de carrera del eje Y,Y限位安装块,Y-Axis Limit Installation Block
+61,"Soporte, final de carrera y motor del eje Y",20.204.0177,Conjunto del soporte del eje Y,Y轴支架组件,Y-Axis Holder Assembly
+61,"Soporte, final de carrera y motor del eje Y",20.205.0109,Conjunto del final de carrera,限位开关组件,Limit Switch Assembly
+61,"Soporte, final de carrera y motor del eje Y",20.204.0178,Conjunto del motor del eje Y,Y轴电机组件,Y-Axis Motor Assembly
+62,"Soporte, final de carrera y motor del eje Y",09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+62,"Soporte, final de carrera y motor del eje Y",05.201.0166,Carcasa del final de carrera,限位开关座,Limit Switch Base
+62,"Soporte, final de carrera y motor del eje Y",04.202.0020,Final de carrera,限位开关,Limit Switch
+62,"Soporte, final de carrera y motor del eje Y",09.202.0014,Tornillo Allen de cabeza abombada M4×5,内六角半圆头螺钉 M4*5,M4 x 5 Hex Socket Domed Head Screw
+62,"Soporte, final de carrera y motor del eje Y",06.201.0019,Rodamiento con pestaña F6800ZZ,F6800ZZ轴承,F6800ZZBearing
+62,"Soporte, final de carrera y motor del eje Y",08.201.0017,Motor paso a paso 57,57电机,57 Motor
+62,"Soporte, final de carrera y motor del eje Y",09.206.0005,"Tornillo autorroscante Phillips de cabeza alomada, punta autoperforante",十字盘头割尾自攻螺钉,/PT 3*6 3 x 6Cross Pan Head Cutting Tapping Screws
+62,"Soporte, final de carrera y motor del eje Y",02.201.0011,Soporte del eje Y,Y轴支架,Y-Axis Holder
+62,"Soporte, final de carrera y motor del eje Y",02.201.0012,Soporte del motor del eje Y,Y电机支架,Y-Axis Motor Holder
+62,"Soporte, final de carrera y motor del eje Y",09.204.0003,Arandela plana M5,平垫 M5,Gasket M5
+62,"Soporte, final de carrera y motor del eje Y",09.205.0001,Tuerca autoblocante M5,自锁螺母 M5,M5 Self-Hold Nut
+62,"Soporte, final de carrera y motor del eje Y",09.203.0022,Tornillo Allen de cabeza cilíndrica M5×16,内六角圆柱头螺钉M5*16,M5 x 16 Hex Socket Domed Head Screw
+62,"Soporte, final de carrera y motor del eje Y",06.206.0011,"Polea dentada 2GT, 20 dientes, correa de 10 mm, eje de 8 mm",2GT-20齿-带宽10-d8-同步轮,2GT-20Gear-Belt Width 10-d8- Timing Pulley
+62,"Soporte, final de carrera y motor del eje Y",09.203.0007,Tornillo Allen de cabeza cilíndrica M4×10,内六角圆柱头螺钉 M4*10,M4 x 10 Hex Socket Domed Head Screw
+63,Bloques de ajuste del eje Y,20.204.0181,Conjunto del bloque de ajuste izquierdo del eje Y,Y左调节块组件,Y-Axis Left Adjustment Block Assembly
+63,Bloques de ajuste del eje Y,20.204.0182,Conjunto del bloque de ajuste derecho del eje Y,Y右调节块组件,Y-Axis Right Adjustment Block Assembly
+64,Bloques de ajuste del eje Y,09.202.0012,Tornillo Allen de cabeza abombada M3×8,内六角半圆头螺钉 M3*8,M3 x 8 Hex Socket Half Round Head Screw
+64,Bloques de ajuste del eje Y,02.201.0010,Arandela de la polea,被动轮垫片,Gasket of the Passive Pulley
+64,Bloques de ajuste del eje Y,06.201.0018,Rodamiento con pestaña F635ZZ,F635ZZ轴承,F635ZZ Bearing
+64,Bloques de ajuste del eje Y,09.204.0021,Arandela plana M3,平垫M3,Gasket M3
+64,Bloques de ajuste del eje Y,09.212.0008,"Tornillo de unión D5×20, casquillo",相册螺钉 D5*20母钉,Mother-Child Screw D5 x 20 - Mother Screw
+64,Bloques de ajuste del eje Y,02.201.0016,Bloque guía,导向块,Guide Block
+64,Bloques de ajuste del eje Y,02.201.0015,Bloque de ajuste,调节块,Adjustment Block
+64,Bloques de ajuste del eje Y,05.201.0146,Tapa de ajuste,调节端盖,Adjustment Cover
+64,Bloques de ajuste del eje Y,05.201.0158,Tuerca moleteada D20,手拧螺母-D20,Thumb Screw-D20
+64,Bloques de ajuste del eje Y,09.212.0009,"Tornillo de unión D5, tornillo",相册螺钉 D5子钉,Mother-Child Screw D5-Child Screw
+64,Bloques de ajuste del eje Y,09.202.0046,Tornillo Allen de cabeza abombada M3×22,内六角半圆头螺钉 M3*22,M3 x 22 Hex Socket Half Round Head Screw
+65,Perfiles del eje Y,20.204.0184,Conjunto del perfil derecho del eje Y,Y右型材组件,Y-Axis Right Profile Assembly
+65,Perfiles del eje Y,20.204.0183,Conjunto del perfil izquierdo del eje Y,Y左型材组件,Y-Axis Left Profile Assembly
+66,Perfiles del eje Y,02.203.0098,Perfil derecho del eje Y,Y右型材,Y-Axis Right Profile Assembly
+66,Perfiles del eje Y,06.212.0001,Conjunto de guía lineal,直线导轨组件,Linear Guide Rail
+66,Perfiles del eje Y,09.203.0024,Tornillo Allen de cabeza cilíndrica M4×28,内六角圆柱头螺钉 M4*28,M4 x 28 Hex Socket Domed Head Screw
+66,Perfiles del eje Y,02.203.0097,Perfil izquierdo del eje Y,Y左型材,Y-Axis Left Profile
+67,Eje X,20.204.0179,Conjunto del eje X,X轴组件,X-Axis Assembly
+68,Eje X,03.202.0075,Cierre de la cadena portacables del eje X,X拖链卡扣,X-Axis Cable Snap
+68,Eje X,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+68,Eje X,02.203.0099,Perfil del eje X,X轴型材,X-Aixs Profile
+68,Eje X,09.203.0024,Tornillo Allen de cabeza cilíndrica M4×28,内六角圆柱头螺钉 M4*28,M4 x 28 Hex Socket Domed Head Screw
+68,Eje X,20.205.0104,Conjunto del motor del eje X,X电机组件,X-Axis Motor Assembly
+68,Eje X,06.212.0001,Conjunto de guía lineal,直线导轨组件,Linear Guide Rail Assembly
+68,Eje X,20.205.0109,Conjunto del final de carrera,限位开关组件,Limit Switch Assembly
+68,Eje X,20.205.0106,Conjunto del cabezal,喷头组件,Print Head Assembly
+68,Eje X,20.205.0108,Conjunto de la correa del eje X,,X-Axis Timing Belt Assembly Cat # 001469
+68,Eje X,02.201.0013,Bloque de unión izquierdo del eje X,X左连接块,X-Axis Left Connection Block
+68,Eje X,20.205.0105,Conjunto del bloque de ajuste del eje X,X调节块组件,X-Axis Adjustment Block Assembly
+68,Eje X,09.202.0053,Tornillo Allen de cabeza abombada M6×28,内六角半圆头螺钉 M6*28,M6 x 28 Hex Socket Half Round Head Screw
+68,Eje X,03.202.0094,Placa de fijación de la cadena portacables del eje X,X拖链安装板,Installation Board of the X-Axis Cable Chain
+69,Eje X,09.202.0008,Tornillo Allen de cabeza abombada M4×6,内六角半圆头螺钉 M4*6,M4 x 6 Hex Socket Half Round Head Screw
+69,Eje X,03.202.0094,Placa de fijación de la cadena portacables del eje X,X拖链安装板,Installation Board of the X-Axis Cable Chain
+69,Eje X,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+69,Eje X,20.205.0107,Conjunto de la polea tensora del eje X,X轴张紧轮组件,X-Axis Tension Pulley Assmebly
+69,Eje X,10.202.0220,Cable del bus CAN,CAN总线,CAN Main Cable
+69,Eje X,03.202.0077,Pinza de la correa del eje Y,Y同步带卡扣,Y-Axis Timing Belt Snap
+69,Eje X,01.201.0043,Placa de expansión CAN,CAN拓展板,CAN Extension Board
+69,Eje X,09.203.0001,Tornillo Allen de cabeza cilíndrica M4×8,内六角圆柱头螺钉 M4*8,M4 x 8 Hex Socket Domed Head Screw
+69,Eje X,03.202.0098,Pinza de la correa del eje X,X同步带卡扣,X-Axis Timing Belt Snap
+69,Eje X,09.202.0004,Tornillo Allen de cabeza abombada M3×10,内六角半圆头螺钉 M3*10,M3 x 10 Hex Socket Half Round Head Screw
+69,Eje X,10.202.0214,Cable del motor y del final de carrera del eje X,X电机线+X轴限位线,X-Axis Motor Cable+X-Axis Limit Cable
+69,Eje X,09.203.0031,Tornillo Allen de cabeza cilíndrica M4×6,内六角圆柱头螺钉 M4*6,M4 x 6 Hex Socket Domed Head Screw
+69,Eje X,09.203.0007,Tornillo Allen de cabeza cilíndrica M4×10,内六角圆柱头螺钉 M4*10,M4 x 10 Hex Socket Domed Head Screw
+69,Eje X,02.201.0017,Bloque de fijación del cabezal,喷头安装块,Print Head Installation Block
+70,Motor y final de carrera del eje X,20.205.0104,Conjunto del motor del eje X,X电机组件,X-Axis Motor Assembly
+70,Motor y final de carrera del eje X,20.205.0109,Conjunto del final de carrera,限位开关组件,Limit Switch Assembly
+71,Motor y final de carrera del eje X,09.202.0053,Tornillo Allen de cabeza abombada M6×28,内六角半圆头螺钉 M6*28,M6 x 28 Hex Socket Half Round Head Screw
+71,Motor y final de carrera del eje X,09.203.0027,Tornillo Allen de cabeza cilíndrica M3×8,内六角圆柱头螺钉 M3*8,M3 x 8 Hex Socket Domed Head Screw
+71,Motor y final de carrera del eje X,09.204.0016,Arandela elástica M6,弹垫 M6,Gasket M6
+71,Motor y final de carrera del eje X,09.202.0014,Tornillo Allen de cabeza abombada M4×5,内六角半圆头螺钉 M4*5,M4 x 5 Hex Socket Half Round Head Screw
+71,Motor y final de carrera del eje X,09.202.0008,Tornillo Allen de cabeza abombada M4×6,内六角半圆头螺钉 M4*6,M3 x 8 Hex Socket Half Round Head Screw
+71,Motor y final de carrera del eje X,09.202.0050,Tornillo Allen de cabeza abombada M8×20,内六角半圆头螺钉 M8*20,M8 x 20 Hex Socket Half Round Head Screw
+71,Motor y final de carrera del eje X,09.203.0001,Tornillo Allen de cabeza cilíndrica M4×8,内六角圆柱头螺钉 M4*8,M4 x 8 Hex Socket Domed Head Screw
+71,Motor y final de carrera del eje X,03.202.0079,Bandera del final de carrera del eje Y,Y限位挡片,Y-Axis Limit Plate
+71,Motor y final de carrera del eje X,09.204.0015,Arandela elástica M8,弹垫 M8,Gasket M8
+71,Motor y final de carrera del eje X,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+71,Motor y final de carrera del eje X,03.201.0059,Placa de fijación de la cadena portacables del eje Y,Y拖链安装板,Installation Board of the Y-Axis
+71,Motor y final de carrera del eje X,06.201.0018,Rodamiento con pestaña F635ZZ,F635ZZ轴承,F635ZZBearing
+71,Motor y final de carrera del eje X,02.201.0014,Base del motor del eje X,X电机座,X-Axis Motor Base
+71,Motor y final de carrera del eje X,06.206.0009,Polea dentada,同步轮,Timing Pulley
+71,Motor y final de carrera del eje X,04.202.0020,Final de carrera,限位开关,Limit Switch
+71,Motor y final de carrera del eje X,08.201.0015,Motor del eje X,X轴电机,X-Axis Motor
+71,Motor y final de carrera del eje X,09.206.0005,"Tornillo autorroscante Phillips de cabeza alomada, punta autoperforante, PT 3×6",十字盘头割尾自攻螺钉/PT3*6,3 x 6 Cross Pan Head Cutting Tapping Screws
+71,Motor y final de carrera del eje X,05.201.0166,Carcasa del final de carrera,限位开关座,Limit Switch Base
+72,Bloque de ajuste y polea tensora del eje X,20.205.0105,Conjunto del bloque de ajuste del eje X,X调节块组件,X-Axis Adjustment Block Assembly
+72,Bloque de ajuste y polea tensora del eje X,20.205.0107,Conjunto de la polea tensora del eje X,X轴张紧轮组件,X-Axis Tension Pulley Assembly
+73,Bloque de ajuste y polea tensora del eje X,05.201.0158,Tuerca moleteada D20,手拧螺母-D20,Thumb Screw-D20
+73,Bloque de ajuste y polea tensora del eje X,09.201.0011,Tornillo Allen avellanado M3×6,内六角沉头螺钉 M3*6,M3 x 6 Hex Socket Countersunk Head Screws
+73,Bloque de ajuste y polea tensora del eje X,05.201.0153,Bloque tensor del eje X,X轴张紧块,X-Axis Tension Block
+73,Bloque de ajuste y polea tensora del eje X,05.201.0146,Tapa de ajuste,调节端盖,Adjustment Cover
+73,Bloque de ajuste y polea tensora del eje X,02.201.0016,Bloque guía,导向块,Guide Block
+73,Bloque de ajuste y polea tensora del eje X,06.211.0002,Pasador φ3×15,销钉轴φ3-15,φ3-15 Pin Shaft
+73,Bloque de ajuste y polea tensora del eje X,02.201.0015,Bloque de ajuste,调节块,Adjustment Block
+73,Bloque de ajuste y polea tensora del eje X,09.202.0046,Tornillo Allen de cabeza abombada M3×22,内六角半圆头螺钉 M3*22,M3 x 22 Hex Socket Half Round Head Screw
+73,Bloque de ajuste y polea tensora del eje X,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+73,Bloque de ajuste y polea tensora del eje X,09.202.0012,Tornillo Allen de cabeza abombada M3×8,内六角半圆头螺钉 M3*8,M3 x 8 Hex Socket Half Round Head Screw
+73,Bloque de ajuste y polea tensora del eje X,02.201.0019,Polea tensora,惰轮,Idler Pulley
+73,Bloque de ajuste y polea tensora del eje X,09.212.0008,"Tornillo de unión D5×20, casquillo",相册螺钉 D5*20母钉,Mother-Child Screw D5 x 20 - Mother Screw
+73,Bloque de ajuste y polea tensora del eje X,06.201.0022,Rodamiento de agujas,滚针轴承,Needle Bearing
+73,Bloque de ajuste y polea tensora del eje X,09.204.0021,Arandela plana M3,平垫M3,Gasket M3
+73,Bloque de ajuste y polea tensora del eje X,06.201.0018,Rodamiento con pestaña F635ZZ,F635ZZ轴承,F635ZZ Bearing
+73,Bloque de ajuste y polea tensora del eje X,09.212.0009,"Tornillo de unión D5, tornillo",相册螺钉 D5子钉,Mother-Child Screw D5-Child Screw
+73,Bloque de ajuste y polea tensora del eje X,02.201.0010,Arandela de la polea,被动轮垫片,Gasket of the Passive Pulley
+74,Cabezal,20.205.0106,Conjunto del cabezal,喷头组件,Print Head Assembly
+75,Cabezal,09.203.0029,Tornillo Allen de cabeza cilíndrica M3×6,内六角圆柱头螺钉 M3*6,M3 x 6 Hex Socket Domed Head Screw
+75,Cabezal,09.202.0009,Tornillo Allen de cabeza abombada M3×12,内六角半圆头螺钉 M3*12,M3 x 12 Hex Socket Half Round Head Screw
+75,Cabezal,01.201.0042,Placa adaptadora del cabezal,,Nozzle Adapter Board Cat # 001404
+75,Cabezal,10.202.0218,Cable adaptador del cabezal n.º 1,1#喷头转接线,Nozzle Adapter Cable
+75,Cabezal,08.201.0018,Motor del extrusor,挤出电机,Extruder Motor
+75,Cabezal,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+75,Cabezal,03.202.0070,Placa trasera del extrusor,挤出背板,Back Panel Extruder
+75,Cabezal,05.201.0226,Placa de presión de la placa del cabezal,喷头板压片,Nozzle Tabletting
+75,Cabezal,05.201.0157,Carcasa del cabezal,喷头罩,Nozzle Cover
+75,Cabezal,09.203.0030,Tornillo Allen de cabeza cilíndrica M3×10,内六角圆柱头螺钉 M3*10,M3 x 10 Hex Socket Domed Head Screw
+75,Cabezal,20.206.0036,Conjunto de la reductora del extrusor,,Gearbox Assembly Cat # 001478
+75,Cabezal,09.202.0002,Tornillo Allen de cabeza abombada M3×16,内六角半圆头螺钉 M3*16,M3 x 16 Hex Socket Half Round Head Screw
+75,Cabezal,20.206.0035,Conjunto del ventilador de capa,,Model Fan Assembly Cat # 001477
+75,Cabezal,09.202.0016,Tornillo Allen de cabeza abombada M3×4,内六角半圆头螺钉 M3*4,M3 x 4 Hex Socket Half Round Head Screw
+75,Cabezal,20.206.0034,Conjunto del disipador del cabezal,,Nozzle Heatsink Assembly Cat # 001476
+75,Cabezal,09.204.0018,"Arandela plana M3, de plástico",平垫 M3-塑胶,Gasket M3-Plastic
+76,Reductora del extrusor,20.206.0036,Conjunto de la reductora del extrusor,,Gearbox Assembly Cat # 001478
+77,Reductora del extrusor,05.205.0009,"Tubo PTFE, gris translúcido",灰色半透明特氟龙管,Gray Semi-Transparent PTFE Tube
+77,Reductora del extrusor,09.203.0020,Tornillo Allen de cabeza cilíndrica baja M3×14,薄头内六角圆柱头螺钉 M3*14,M3*14 Hex Socket Half Round Head Screws - Thin Type
+77,Reductora del extrusor,02.204.0008,Engranaje compuesto reductor,减速组合齿轮,Reduction Gear
+77,Reductora del extrusor,05.201.0165,Tapa de la reductora,齿轮箱盖,Gearbox Cover
+77,Reductora del extrusor,06.201.0015,Rodamiento MR84ZZ,MR84zz轴承,MR84zz Linear Bearing
+77,Reductora del extrusor,09.202.0009,Tornillo Allen de cabeza abombada M3×12,内六角半圆头螺钉 M3*12,M3 x 12 Hex Socket Half Round Head Screw
+77,Reductora del extrusor,05.209.0043,Pinza del tubo PTFE,特氟龙管卡爪,PTFE Tube Claw
+77,Reductora del extrusor,09.205.0011,Tuerca cuadrada M3,方形螺母M3,M3 Square Nut
+77,Reductora del extrusor,02.204.0009,Engranaje compuesto de alimentación,挤出组合齿轮,Extrusion and Gear Combination
+77,Reductora del extrusor,06.211.0003,Pasador φ3×24,销钉轴φ3-24,φ3-24 Pin Shaft
+77,Reductora del extrusor,20.207.0007,Conjunto del mecanismo de alimentación del extrusor,OrangeStorm Giga 挤出夹组件,Extruder Clip Assembly
+77,Reductora del extrusor,05.201.0225,Base de la reductora,齿轮箱底座,Gearbox Base
+77,Reductora del extrusor,02.202.0006,Palanca de presión del extrusor,挤出夹,Extruder Clip
+77,Reductora del extrusor,06.211.0002,Pasador φ3×15,销钉轴φ3-15,φ3-15 Pin Shaft
+77,Reductora del extrusor,06.204.0012,"Muelle de compresión D6×19,5",压缩弹簧D6x19.5,Compression Spring
+78,Ventilador de capa,20.206.0035,Conjunto del ventilador de capa,,Model Cooling Fan Assembly Cat # 001477
+79,Ventilador de capa,09.202.0040,Tornillo Phillips de cabeza redonda M2×4,十字半圆头螺钉 M2*4,M2 x 4 Cross Half Round Head Screw
+79,Ventilador de capa,03.203.0010,Soporte del ventilador del cabezal,喷头风扇支架,Nozzle Fan Holder
+79,Ventilador de capa,04.203.0025,Ventilador radial 5015,,5015 Blower Fan Cat # 001429
+79,Ventilador de capa,09.202.0002,Tornillo Allen de cabeza abombada M3×16,内六角半圆头螺钉 M3*16,M3 x 16 Hex Socket Half Round Head Screw
+79,Ventilador de capa,05.201.0149,Conducto de aire derecho,右导风件,Right Wind Guide
+79,Ventilador de capa,06.209.0009,Placa de iluminación del cabezal,挤出灯板,Extruder Light Board
+79,Ventilador de capa,05.201.0176,Bloque de fijación del sensor de proximidad,接近开关安装块,Proximity Switch Installation Block
+79,Ventilador de capa,05.201.0148,Conducto de aire izquierdo,左导风件,Left Wind Guide
+79,Ventilador de capa,05.201.0108,Difusor de la iluminación del cabezal,挤出灯罩,Extruder Light Board
+79,Ventilador de capa,09.202.0004,Tornillo Allen de cabeza abombada M3×10,内六角半圆头螺钉 M3*10,M3 x 10 Hex Socket Half Round Head Screw
+79,Ventilador de capa,09.202.0001,Tornillo Allen de cabeza abombada M3×6,内六角半圆头螺钉 M3*6,M3 x 6 Hex Socket Half Round Head Screw
+79,Ventilador de capa,04.202.0017,Sensor de proximidad,,Proximity Switch Cat # 001422
+80,Disipador del cabezal,20.206.0034,Conjunto del disipador del cabezal,,Nozzle Heatsink Assembly Cat # 001476
+81,Disipador del cabezal,09.202.0009,Tornillo Allen de cabeza abombada M3×12,内六角半圆头螺钉 M3*12,M3 x 12 Hex Socket Half Round Head Screw
+81,Disipador del cabezal,04.203.0024,Ventilador axial,,Axial Flow Fan Cat # 001428
+81,Disipador del cabezal,09.208.0007,Separador hexagonal de latón,六角铜螺柱,Hex Socket Brass Stud
+81,Disipador del cabezal,02.206.0008,Disipador,散热块,Heatsink
+81,Disipador del cabezal,02.208.0006,Conjunto de la termobarrera (heatbreak),喉管组件,Throat Assembly
+81,Disipador del cabezal,05.209.0031,Funda de silicona del bloque calefactor,,Silicone Case Cat # 001438
+81,Disipador del cabezal,05.205.0006,"Tubo PTFE, azul claro",PTFE管-淡蓝色,PTFE Tube-Light Blue
+81,Disipador del cabezal,03.203.0008,Anillo de retención del calentador,加热片卡环,Heatsink Clip
+81,Disipador del cabezal,09.213.0006,Prisionero M3×4,顶丝 M3*4,M3 x 4 Jackscrew
+81,Disipador del cabezal,09.207.0022,"Tornillo Allen de cabeza cilíndrica, con arandela elástica, M2,5×18",内六角圆柱头弹垫组合螺丝M2.5*18,M2.5 x 18 Hex Socket Domed Head Screws and with Washer
+81,Disipador del cabezal,04.210.0014,Calentador cerámico,陶瓷加热片,Ceramic Heating Plate
+81,Disipador del cabezal,02.207.0046,"Boquilla de 0,6 mm",0.6喷嘴,0.6 mm Nozzle
